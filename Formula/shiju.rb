@@ -1,25 +1,25 @@
 class Shiju < Formula
   desc "Rust-first autonomous agent runtime CLI"
   homepage "https://github.com/hunzhiwange/shiju"
-  version "0.8.9"
+  version "0.8.11"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.9/shiju-aarch64-apple-darwin.tar.gz"
-      sha256 "3b26ba8441efdaf7695fb9734bcac3a5bbec2d9ba58148baf69f85d5e7641bb9"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.11/shiju-aarch64-apple-darwin.tar.gz"
+      sha256 "6932f031d92b5b4f8a8294d445b615eb860f72e27143adb2fa674d6f8056acd9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.9/shiju-x86_64-apple-darwin.tar.gz"
-      sha256 "3cf30961f5de9266c92ecc6151c67fa3f4817ebccc98f2987d5d7006a9ae6b7c"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.11/shiju-x86_64-apple-darwin.tar.gz"
+      sha256 "1121ff9990483c65eefd8771c1daf94c9dce9d971c7ed2d5bbca831681d1e4a2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.9/shiju-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a07eb0b4d59d06aa29989b31d6e86d59597dbcbb66f5cf70828c6c0ff3c32750"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.11/shiju-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a3c2bb7c80707a57075838a03d4751d09c7c824cf6b4eae70fff7554e01ad2e2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.9/shiju-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "01c9d27cd22fd8144197b2d9a115b56974ccc2757a6ac3b60f3f1ec6d839c9cf"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.11/shiju-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "bfd6cb79e4484e887890c4d38efed50ce798cbf143f5a964fb886a93fdf8c084"
     end
   end
   license "MIT"

@@ -1,25 +1,25 @@
 class ShijuAcp < Formula
   desc "Agent Client Protocol bridge for ShiJu"
   homepage "https://github.com/hunzhiwange/shiju"
-  version "0.8.9"
+  version "0.8.11"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.9/shiju-acp-aarch64-apple-darwin.tar.gz"
-      sha256 "e6770b3eb74fb884ef0e44f718e4ea8a3242358cf4ab60ad9aa5ffcf7783dbb0"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.11/shiju-acp-aarch64-apple-darwin.tar.gz"
+      sha256 "9a51b3d795fb7fc5de26e19bb342d5829a2d2ddb1203f88c3c0e445d175d0c1e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.9/shiju-acp-x86_64-apple-darwin.tar.gz"
-      sha256 "cc5adc21a5bf3fd9b137701251c99afdcb4fcc9bb1312e6ec5fa78eeb94c4213"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.11/shiju-acp-x86_64-apple-darwin.tar.gz"
+      sha256 "756cdee6051a0e3272040fefb8424496df2fa5ca34ed13939fd5feac6649f0d6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.9/shiju-acp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8a7e2083fb9bef65d70ce58130776949f67612af5d2082406dae4cdbec02ad1a"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.11/shiju-acp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7d8cd1ed64c8847e43163f705fc84e4e0486c6f9b4a7d77f56b80c5d5e776365"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.9/shiju-acp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "09879aae69249edc6683df7a6dae6e245e57494c846f4bf8a22ddaee8f505a0b"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.11/shiju-acp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "32d95c616dae2e38747d5bad933d2b9197cda761f93e27c7beb5e61bf99b495a"
     end
   end
   license "MIT"
