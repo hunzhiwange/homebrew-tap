@@ -1,25 +1,25 @@
 class ShijuWebview < Formula
   desc "Cross-platform WebView window for VibeWindow"
   homepage "https://github.com/hunzhiwange/shiju"
-  version "0.8.13"
+  version "0.8.15"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.13/shiju-webview-aarch64-apple-darwin.tar.gz"
-      sha256 "5f03d877972fbba56fa49e132a95b2fc3bc56125d0de1f33d3e173b076de8ad1"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.15/shiju-webview-aarch64-apple-darwin.tar.gz"
+      sha256 "6d631a70ccb18298f25ea7f4aa0aab6c1d1c52c9487daf6365188fcbfc96ec4f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.13/shiju-webview-x86_64-apple-darwin.tar.gz"
-      sha256 "446f10684a2b6388d935fa2678d0a6678f0662b7334c6da0bea8d1aaf9b1ea23"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.15/shiju-webview-x86_64-apple-darwin.tar.gz"
+      sha256 "2e57a27dcd3c496e6d401d46a007f88803daf959e88566a892560c3b2cb4a6a7"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.13/shiju-webview-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d866da038ff9a8d0e1e2b6cadd203b5679539036e7042dedc565dafa17a04144"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.15/shiju-webview-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "19a46e29890eab4e921a22f79093040e953828cb0592a65e8b2f41f33ebdc72b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.13/shiju-webview-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ef138980f8cc8bbef16dc867f8f4f039a6c8d2fd5ef582851e13db8a06f9c770"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.15/shiju-webview-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e3e8232cc0821afec8593e4a8245aa7c2987e67286bb7f6f13395327ae9a4d94"
     end
   end
   license "MIT"
