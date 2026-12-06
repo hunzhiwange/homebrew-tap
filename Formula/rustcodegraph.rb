@@ -1,25 +1,25 @@
 class Rustcodegraph < Formula
   desc "Local-first code intelligence graph and CLI for AI agents"
   homepage "https://github.com/hunzhiwange/rustcodegraph"
-  version "2.0.3"
+  version "2.0.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.3/rustcodegraph-aarch64-apple-darwin.tar.xz"
-      sha256 "ae02c3550f5eef4b12c344f2ab924dab240dd5c090096c89a19a6dc7d2808755"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.5/rustcodegraph-aarch64-apple-darwin.tar.xz"
+      sha256 "dcbe2aa37656df2ff225cda5a90bf5a0a318141c8f14336c5d8b8240a5775693"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.3/rustcodegraph-x86_64-apple-darwin.tar.xz"
-      sha256 "b5d1e5e0229bf36b3b4cfd897f4d6b32e75eb0edab9902cdc01412ab1d335cb9"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.5/rustcodegraph-x86_64-apple-darwin.tar.xz"
+      sha256 "a9de5ad41ed126cdc2e0f928a841baf20c9868d3d2287531efddb2ea4e78b34d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.3/rustcodegraph-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "506126aaa9488cf8286a54628fced94ddaa2cf5ce6dee44bfeb09d0829a0181e"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.5/rustcodegraph-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "631557242e32a05f0cd35acad069d22259cab9b79476b10c6d0419e176582112"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.3/rustcodegraph-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bb64888f0d3fccf2b38313f8aad536ce5668cdebce5cc16db6e0ea95650e54a8"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.5/rustcodegraph-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6d1192c55d1f2cb1cee393e0facf5bb34c93ec990a5159c81c58ed5051879991"
     end
   end
   license "MIT"
