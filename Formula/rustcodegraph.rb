@@ -1,25 +1,25 @@
 class Rustcodegraph < Formula
   desc "Local-first code intelligence graph and CLI for AI agents"
   homepage "https://github.com/hunzhiwange/rustcodegraph"
-  version "2.0.5"
+  version "2.0.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.5/rustcodegraph-aarch64-apple-darwin.tar.xz"
-      sha256 "dcbe2aa37656df2ff225cda5a90bf5a0a318141c8f14336c5d8b8240a5775693"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.6/rustcodegraph-aarch64-apple-darwin.tar.xz"
+      sha256 "b08c4d6a7606cae60c1f9e296c93dc581fda4ad3287d0ed48ef038986b11eed2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.5/rustcodegraph-x86_64-apple-darwin.tar.xz"
-      sha256 "a9de5ad41ed126cdc2e0f928a841baf20c9868d3d2287531efddb2ea4e78b34d"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.6/rustcodegraph-x86_64-apple-darwin.tar.xz"
+      sha256 "3056a07b07aae12faa347a934f560070e7c0c1891fb959e5f20493ffdd7ed142"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.5/rustcodegraph-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "631557242e32a05f0cd35acad069d22259cab9b79476b10c6d0419e176582112"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.6/rustcodegraph-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d42c00a396b4b3aa1cef0782e3cd88dbe7449c70ef73e6b704dfbfd7595fb0b9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.5/rustcodegraph-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6d1192c55d1f2cb1cee393e0facf5bb34c93ec990a5159c81c58ed5051879991"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.6/rustcodegraph-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e8f1a55b85d03ccde654bcc6064231535712a47a322371607778b0faa522120c"
     end
   end
   license "MIT"
