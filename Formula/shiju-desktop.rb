@@ -1,25 +1,25 @@
 class ShijuDesktop < Formula
   desc "Desktop application for ShiJu"
   homepage "https://github.com/hunzhiwange/shiju"
-  version "0.8.19"
+  version "0.8.20"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.19/shiju-desktop-aarch64-apple-darwin.tar.gz"
-      sha256 "d842914d7b79736f565ce5b2b94e2504b5b6b55036b7b5a49a0f6ba2eecc8525"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.20/shiju-desktop-aarch64-apple-darwin.tar.gz"
+      sha256 "d7b46436274231b7dc5efe8f7bdd6689f5757b55cd0046345f57245a59b16e18"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.19/shiju-desktop-x86_64-apple-darwin.tar.gz"
-      sha256 "c36ece489de1c4c1deae53ccf04919aef4bd155adf33bb02b5203b8fcedfa295"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.20/shiju-desktop-x86_64-apple-darwin.tar.gz"
+      sha256 "6f55e4f4fcafebe5716f504f63f5fcf78685ffe134663de84e6c32a020ab39a4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.19/shiju-desktop-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c42a05e6793fe6b328e5ca5b1c1a12ee394c4f97073a231340b1aaaf908fe3a6"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.20/shiju-desktop-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "de39d9734c0a601d1fcf39a35256932ab65a480bc182b486701e07f71cae17a3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.19/shiju-desktop-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b0e33a28d160db0a74975ea3eb17f648cd157ce62392cbd111baeaf25aab0a15"
+      url "https://github.com/hunzhiwange/shiju/releases/download/v0.8.20/shiju-desktop-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f70c23cfe84f2efa797edf23f81a3a7f1276bf0d0968dc27392e46debff037e2"
     end
   end
   license "MIT"
