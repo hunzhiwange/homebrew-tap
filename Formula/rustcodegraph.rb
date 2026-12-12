@@ -1,25 +1,25 @@
 class Rustcodegraph < Formula
   desc "Local-first code intelligence graph and CLI for AI agents"
   homepage "https://github.com/hunzhiwange/rustcodegraph"
-  version "2.0.7"
+  version "2.0.8"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.7/rustcodegraph-aarch64-apple-darwin.tar.xz"
-      sha256 "b9accc4280736f4510a8b29e2c5942a863f1096277fa21f9be88f1cacbeb5797"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.8/rustcodegraph-aarch64-apple-darwin.tar.xz"
+      sha256 "423186787170b58662a3540705ee3bd837f4a569ec868b35bc218b5b25fc497d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.7/rustcodegraph-x86_64-apple-darwin.tar.xz"
-      sha256 "aacb4167a6d1ce4cc8c5d486e7164223fd2588ba5e92ef1faf6c63c7bfcac2db"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.8/rustcodegraph-x86_64-apple-darwin.tar.xz"
+      sha256 "1aac83322158f5472e2fcde117c0cdeeee97080804e3219a37d2e2dec6e4b17a"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.7/rustcodegraph-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5a51e4efb0c934ea26adbc118e5605882344a6ecce12703d7e5308af54e8a897"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.8/rustcodegraph-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "a9558ee7fa67b8586ab6cc084387504320e391f2ccee38f03a4febce3c8093d9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.7/rustcodegraph-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "89df8eedae379325495149cc3c84d749436abc657bf2446ee14c8b79721f8051"
+      url "https://github.com/hunzhiwange/rustcodegraph/releases/download/v2.0.8/rustcodegraph-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f7d91074ad56c78676e00153a743ff41984ae9ee3be5612a0a8831b17c9e416a"
     end
   end
   license "MIT"
